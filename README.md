@@ -87,3 +87,11 @@ The supplied master datasets do not contain a verified Urban/Rural label. The lo
 - The dashboard map displays only shops with usable coordinates in its prepared dataset.
 - Shop addresses in map popups depend on the address field being present in the location data; blank source addresses cannot be reconstructed from coordinates alone.
 - Review all data-coverage, missingness and location-eligibility caveats before presenting aggregate totals.
+
+## Geographical analysis outputs
+
+The following maps are available in the `reports/figures/` directory:
+
+- [District-wise map-ready shops](reports/figures/district_wise_map_ready_shops.png)
+- [Telangana PDS geographical distribution](reports/figures/telangana_pds_geographical_distribution.png)
+-
